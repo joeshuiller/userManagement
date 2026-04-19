@@ -1,0 +1,17 @@
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/bin/Debug/net10.0/App.Infrastructure.deps.json
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/bin/Debug/net10.0/App.Infrastructure.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/bin/Debug/net10.0/App.Infrastructure.pdb
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/bin/Debug/net10.0/App.Application.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/bin/Debug/net10.0/App.Domain.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/bin/Debug/net10.0/App.Application.pdb
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/bin/Debug/net10.0/App.Domain.pdb
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/App.Infrastructure.csproj.AssemblyReference.cache
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/App.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/App.Infrastructure.AssemblyInfoInputs.cache
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/App.Infrastructure.AssemblyInfo.cs
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/App.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/App.Infr.D9A1D18F.Up2Date
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/App.Infrastructure.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/refint/App.Infrastructure.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/App.Infrastructure.pdb
+/Users/softsaenz/Documents/pruebas/userManagement/App.Infrastructure/obj/Debug/net10.0/ref/App.Infrastructure.dll

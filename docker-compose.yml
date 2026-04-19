@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: mssql_gestion_usuarios
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=SuperSecretPass123!
+    ports:
+      - "1433:1433"
+    volumes:
+      - ./init.sql:/tmp/init.sql # Archivo de inicialización
+      - sql_data:/var/opt/mssql # ¡NUEVO! Aquí se guardan los datos reales de la BD
+
+# Declaramos el volumen administrado por Docker
+volumes:
+  sql_data:

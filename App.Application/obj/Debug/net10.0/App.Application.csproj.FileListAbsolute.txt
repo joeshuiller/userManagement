@@ -1,0 +1,15 @@
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/App.Application.csproj.AssemblyReference.cache
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/App.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/App.Application.AssemblyInfoInputs.cache
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/App.Application.AssemblyInfo.cs
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/App.Application.csproj.CoreCompileInputs.cache
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/bin/Debug/net10.0/App.Application.deps.json
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/bin/Debug/net10.0/App.Application.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/bin/Debug/net10.0/App.Application.pdb
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/bin/Debug/net10.0/App.Domain.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/bin/Debug/net10.0/App.Domain.pdb
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/App.Appl.090A7001.Up2Date
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/App.Application.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/refint/App.Application.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/App.Application.pdb
+/Users/softsaenz/Documents/pruebas/userManagement/App.Application/obj/Debug/net10.0/ref/App.Application.dll

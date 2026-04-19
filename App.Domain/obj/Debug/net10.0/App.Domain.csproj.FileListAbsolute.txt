@@ -1,0 +1,11 @@
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/bin/Debug/net10.0/App.Domain.deps.json
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/bin/Debug/net10.0/App.Domain.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/bin/Debug/net10.0/App.Domain.pdb
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/obj/Debug/net10.0/App.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/obj/Debug/net10.0/App.Domain.AssemblyInfoInputs.cache
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/obj/Debug/net10.0/App.Domain.AssemblyInfo.cs
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/obj/Debug/net10.0/App.Domain.csproj.CoreCompileInputs.cache
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/obj/Debug/net10.0/App.Domain.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/obj/Debug/net10.0/refint/App.Domain.dll
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/obj/Debug/net10.0/App.Domain.pdb
+/Users/softsaenz/Documents/pruebas/userManagement/App.Domain/obj/Debug/net10.0/ref/App.Domain.dll

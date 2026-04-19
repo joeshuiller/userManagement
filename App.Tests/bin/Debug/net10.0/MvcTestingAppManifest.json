@@ -1,0 +1,6 @@
+{
+  "App.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/softsaenz\/Documents\/pruebas\/userManagement\/App.Api",
+  "App.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/softsaenz\/Documents\/pruebas\/userManagement\/App.Application",
+  "App.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/softsaenz\/Documents\/pruebas\/userManagement\/App.Domain",
+  "App.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/softsaenz\/Documents\/pruebas\/userManagement\/App.Infrastructure"
+}

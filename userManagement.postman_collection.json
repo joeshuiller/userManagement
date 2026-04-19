@@ -1,0 +1,80 @@
+{
+  "info": {
+    "_postman_id": "37ec9dbc-32e8-4daf-8574-8e6efd47ef82",
+    "name": "userManagement",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "19675535"
+  },
+  "item": [
+    {
+      "name": "Listar Usuario",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5254/api/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Listar Usuario buscar ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5254/api/users/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "api",
+            "users",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear Usuario",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\n    \"nombre\": \"janes saenz\",\n    \"email\": \"janes_saenz@hotmail.com\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5254/api/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
